@@ -9,9 +9,6 @@ window.addEventListener("load", function () {
 	video.loop = false;
 	video.load();
 
-	// Show the initial volume
-	updateVolumeInfo();
-
 	// Play
 	document.querySelector("#play").addEventListener("click", function () {
 		console.log("Play Video");
